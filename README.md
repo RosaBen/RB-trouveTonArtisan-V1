@@ -6,14 +6,18 @@
 ### Install front end
 
 ```
-cd frontend
+cd frontend/
 pnpm install
 pnpm run dev
 ```
 
-### Import Database
+### Import Database 
+
+il faut être dans fichier /frontend
 ```
-sudo mysql < frontend/DB/schema.sql
-sudo mysql < frontend/DB/data.sql
+sudo mysql < DB/schema.sql
+sudo mysql < DB/data.sql
 ```
+
+
 
