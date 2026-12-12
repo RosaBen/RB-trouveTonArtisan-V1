@@ -1,5 +1,6 @@
 import { Routes, Route } from "react-router-dom";
 import Header from "./components/Header";
+import Footer from "./components/Footer";
 import Home from "./pages/Home";
 import Artisan from "./pages/Artisan";
 import ListArtisans from "./pages/ListArtisans";
@@ -15,6 +16,9 @@ function App() {
         <Route path="/artisan" element={<Artisan />} />
         <Route path="/liste" element={<ListArtisans />} />
       </Routes>
+      <footer>
+        <Footer />
+      </footer>
     </div>
   );
 }

@@ -28,16 +28,29 @@ body {
 }
 
 button,
-.logo-btn {
+.logo-btn,
+footer a {
   cursor: pointer;
   font-family: "graphik";
   font-weight: 700;
 }
 
+header,
+footer {
+  background: #f1f8fc;
+}
+header button,
+footer button,
+footer a {
+  font-size: 2.5rem;
+  border: none;
+  background: #f1f8fc;
+  color: #00497c;
+}
+
 /* HEADER */
 
 header {
-  background: #f1f8fc;
   display: flex;
   flex-direction: column;
   padding: 0 0.5rem;
@@ -45,9 +58,6 @@ header {
 }
 
 .menu-btn {
-  font-size: 2.5rem;
-  border: none;
-  background: #f1f8fc;
   align-self: flex-end;
 }
 
@@ -88,4 +98,13 @@ header .search-bar {
 .search-bar input:focus {
   border: none;
   outline: none;
+}
+
+/* FOOTER */
+
+footer {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 0.5rem 2rem;
 }

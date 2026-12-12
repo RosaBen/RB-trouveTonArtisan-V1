@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import { TiThMenu } from "react-icons/ti";
+
 import Button from "./Button";
 import logo from "../assets/images/Logo.png";
 import SearchBar from "./SearchBar";
