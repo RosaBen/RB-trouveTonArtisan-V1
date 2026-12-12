@@ -4,6 +4,10 @@ import Footer from "./components/Footer";
 import Home from "./pages/Home";
 import Artisan from "./pages/Artisan";
 import ListArtisans from "./pages/ListArtisans";
+import Accessibility from "./pages/Accessibility";
+import Cookies from "./pages/Cookies";
+import Mentions from "./pages/Mentions";
+import RGPD from "./pages/RGPD";
 
 function App() {
   return (
@@ -15,6 +19,10 @@ function App() {
         <Route path="/" element={<Home />} />
         <Route path="/artisan" element={<Artisan />} />
         <Route path="/liste" element={<ListArtisans />} />
+        <Route path="/accessibilite" element={<Accessibility />} />
+        <Route path="/cookies" element={<Cookies />} />
+        <Route path="/mentions" element={<Mentions />} />
+        <Route path="/rgpd" element={<RGPD />} />
       </Routes>
       <footer>
         <Footer />
