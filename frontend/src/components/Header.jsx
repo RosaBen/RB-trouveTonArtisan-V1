@@ -1,8 +1,10 @@
 import { Link } from "react-router-dom";
 import { TiThMenu } from "react-icons/ti";
+import { pagesHeader } from "../assets/data/data.js";
+import PopUpModal from "./PopUpModal.jsx";
 
 import Button from "./Button";
-import Menu from "./Menu";
+
 import logo from "../assets/images/Logo.png";
 import SearchBar from "./SearchBar";
 import { useState } from "react";
@@ -16,7 +18,13 @@ export default function Header() {
     <>
       {!open && <Button text={<TiThMenu />} btn={toggle} classn="menu-btn" />}
       {open && <div className="overlay"></div>}
-      {open && <Menu close={() => setOpen(false)} />}
+      {open && (
+        <PopUpModal
+          close={() => setOpen(false)}
+          modalLinks={pagesHeader}
+          classn="header-links"
+        />
+      )}
       <Link to="/">
         <img
           src={logo}

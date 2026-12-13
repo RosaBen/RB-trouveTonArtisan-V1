@@ -1,0 +1,143 @@
+header,
+footer {
+  background: #f1f8fc;
+}
+header button,
+footer button,
+footer > a {
+  font-size: 2.5rem;
+  border: none;
+  background: #f1f8fc;
+  color: #00497c;
+}
+header {
+  display: flex;
+  flex-direction: column;
+  padding: 0 0.5rem;
+  align-items: center;
+  position: relative;
+}
+
+.menu-btn {
+  align-self: flex-end;
+}
+
+.logo-btn {
+  width: 200px;
+  z-index: 0;
+}
+
+footer {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 0.5rem 2rem;
+  position: relative;
+}
+
+/* POP up MOdal */
+
+.modal {
+  background: #0074c7;
+  display: flex;
+  gap: 1rem;
+  z-index: 11;
+  padding: 0 0 1rem 1rem;
+}
+
+.modal a,
+.contacts {
+  color: #f1f8fc;
+}
+
+hr {
+  border: 1px solid #f1f8fc;
+}
+
+.modal ul {
+  margin-top: 1.5rem;
+}
+
+.modal button {
+  background: #0074c7;
+  color: #f1f8fc;
+  font-size: 1.2rem;
+  align-self: flex-start;
+  margin-right: 0.5rem;
+}
+
+.header-links,
+.footer-links {
+  position: absolute;
+}
+
+.header-links {
+  right: 0;
+}
+
+.footer-links {
+  left: 0;
+  bottom: 100%;
+}
+
+.contacts {
+  min-width: 230px;
+  position: absolute;
+  right: 0%;
+  bottom: 100%;
+}
+
+.contacts .infos {
+  margin-top: 1.5rem;
+}
+
+.contacts p,
+.contacts address {
+  margin-bottom: 1rem;
+}
+
+hr {
+  margin-bottom: 1rem;
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 10;
+}
+
+/* SEARCH BAR */
+
+header .search-bar {
+  margin-bottom: 1rem;
+  width: 100%;
+}
+
+.search-bar {
+  border: 2px solid #0074c7;
+  padding: 0.5rem;
+  border-radius: 1.5rem;
+}
+
+.search-bar label {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.search-bar input {
+  width: 300px;
+  background: #f1f8fc;
+  border: none;
+}
+
+.search-bar input::placeholder,
+.search-bar label {
+  color: #0074c7;
+}
+
+.search-bar input:focus {
+  border: none;
+  outline: none;
+}
