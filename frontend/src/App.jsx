@@ -10,6 +10,7 @@ import Mentions from "./pages/Mentions";
 import RGPD from "./pages/RGPD";
 import "./assets/styles/header_footer.css";
 import "./assets/styles/cards.css";
+import { threeCrafstmen } from "./assets/data/data";
 
 function App() {
   return (
@@ -18,8 +19,11 @@ function App() {
         <Header />
       </header>
       <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/artisan" element={<Artisan />} />
+        <Route path="/" element={<Home homecards={threeCrafstmen} />} />
+        <Route
+          path="/artisan"
+          element={<Artisan homecards={threeCrafstmen} />}
+        />
         <Route path="/liste" element={<ListArtisans />} />
         <Route path="/accessibilite" element={<Accessibility />} />
         <Route path="/cookies" element={<Cookies />} />

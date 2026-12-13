@@ -1,11 +1,10 @@
 import Cards from "../components/Cards";
-import { threeCrafstmen } from "../assets/data/data";
 
-export default function Home() {
+export default function Home({ homecards }) {
   return (
     <main>
       <h1>Les artisans du mois</h1>
-      <Cards homecards={threeCrafstmen} />
+      <Cards homecards={homecards} />
     </main>
   );
 }

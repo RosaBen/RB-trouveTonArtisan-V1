@@ -1,3 +1,7 @@
+import boulanger from "../images/boulangerie.svg";
+import boucher from "../images/boucher.jpg";
+import chocolat from "../images/chocolat.jpg";
+
 export const pagesHeader = [
   {
     path: "/liste",
@@ -44,7 +48,9 @@ export const threeCrafstmen = [
     note: 4.5,
     specialite: "boucher",
     ville: "Lyon",
-    page: "/artisan"
+    page: "/artisan",
+    image: boucher,
+    propos: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus eleifend ante sem, id volutpat massa fermentum nec. Praesent volutpat scelerisque mauris, quis sollicitudin tellus sollicitudin. "
 
   },
   {
@@ -52,7 +58,9 @@ export const threeCrafstmen = [
     note: 4.8,
     specialite: "boulanger",
     ville: "Montélimar",
-    page: "/artisan"
+    page: "/artisan",
+    image: boulanger,
+    propos: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus eleifend ante sem, id volutpat massa fermentum nec. Praesent volutpat scelerisque mauris, quis sollicitudin tellus sollicitudin. "
 
   },
   {
@@ -60,7 +68,9 @@ export const threeCrafstmen = [
     note: 4.9,
     specialite: "chocolatier",
     ville: "Lyon",
-    page: "/artisan"
+    page: "/artisan",
+    image: chocolat,
+    propos: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus eleifend ante sem, id volutpat massa fermentum nec. Praesent volutpat scelerisque mauris, quis sollicitudin tellus sollicitudin. "
 
   },
 

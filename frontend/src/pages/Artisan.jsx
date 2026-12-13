@@ -1,3 +1,9 @@
-export default function Artisan() {
-  return <h1>Artisan 1</h1>;
+import Cards from "../components/Cards";
+
+export default function Artisan({ homecards }) {
+  return (
+    <main>
+      <Cards homecards={homecards} />
+    </main>
+  );
 }

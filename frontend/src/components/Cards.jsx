@@ -1,7 +1,10 @@
 import { CiLocationOn } from "react-icons/ci";
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
+import Button from "./Button";
 
 export default function Cards({ homecards }) {
+  const location = useLocation();
+
   const homeCards = homecards.map((card) => {
     return (
       <Link key={card.nom} to={card.page} className="home-card">
@@ -17,5 +20,33 @@ export default function Cards({ homecards }) {
       </Link>
     );
   });
-  return homeCards;
+
+  const craftman = homecards[1];
+
+  return (
+    <>
+      {location.pathname === "/" && homeCards}
+      {location.pathname === "/artisan" && (
+        <>
+          <div className="craftman-infos">
+            <h1>{craftman.nom}</h1>;
+            <img src={craftman.image} alt="" />
+            <div className="note">{craftman.note}</div>
+            <p>{craftman.specialite}</p>
+            <address>
+              <CiLocationOn className="icon" />
+              {craftman.ville}
+            </address>
+            <h2>A propos</h2>
+            <p>{craftman.propos}</p>
+          </div>
+          <Button
+            btn={console.log("testArtisan")}
+            text="Contactez"
+            classn="open-form"
+          />
+        </>
+      )}
+    </>
+  );
 }
