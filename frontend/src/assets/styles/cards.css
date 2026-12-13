@@ -39,9 +39,10 @@ address {
   gap: 1rem;
 }
 
-.craftman .note {
-  width: 40px;
-  height: 40px;
+.home-card .note {
+  width: 50px;
+  height: 50px;
+  font-size: 1.5rem;
 }
 
 /* Artisan page */
@@ -52,6 +53,7 @@ address {
   align-items: center;
   color: #f1f8fc;
   margin-bottom: 2rem;
+  position: relative;
 }
 
 .craftman-infos {

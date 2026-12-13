@@ -2,7 +2,7 @@ import { CiLocationOn } from "react-icons/ci";
 import { Link, useLocation } from "react-router-dom";
 import Button from "./Button";
 
-export default function Cards({ homecards }) {
+export default function Cards({ homecards, setOpenForm }) {
   const location = useLocation();
 
   const homeCards = homecards.map((card) => {
@@ -29,7 +29,7 @@ export default function Cards({ homecards }) {
       {location.pathname === "/artisan" && (
         <main className="artisan-page">
           <div className="craftman-infos">
-            <h1>{craftman.nom}</h1>;
+            <h1>{craftman.nom}</h1>
             <img src={craftman.image} alt={craftman.nom} />
             <div className="note">{craftman.note}</div>
             <p>{craftman.specialite}</p>
@@ -41,7 +41,7 @@ export default function Cards({ homecards }) {
             <p>{craftman.propos}</p>
           </div>
           <Button
-            btn={console.log("testArtisan")}
+            btn={() => setOpenForm(true)}
             text="Contactez"
             classn="open-form"
           />

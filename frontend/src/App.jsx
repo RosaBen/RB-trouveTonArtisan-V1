@@ -10,6 +10,7 @@ import Mentions from "./pages/Mentions";
 import RGPD from "./pages/RGPD";
 import "./assets/styles/header_footer.css";
 import "./assets/styles/cards.css";
+import "./assets/styles/form.css";
 import { threeCrafstmen } from "./assets/data/data";
 
 function App() {
