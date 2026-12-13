@@ -51,3 +51,12 @@ input:focus {
   padding: 0.3rem;
   border-radius: 0.5rem;
 }
+
+.open-form {
+  border: none;
+  background: #0074c7;
+  color: #f1f8fc;
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+  letter-spacing: 1px;
+}

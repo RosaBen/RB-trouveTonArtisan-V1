@@ -1,3 +1,8 @@
-export default function ListArtisans() {
-  return <h1>Liste des artisans</h1>;
+import Cards from "../components/Cards";
+export default function ListArtisans({ listcards }) {
+  return (
+    <main className="list-page">
+      <Cards listcards={listcards} />
+    </main>
+  );
 }

@@ -48,6 +48,7 @@ export const threeCrafstmen = [
     note: 4.5,
     specialite: "boucher",
     ville: "Lyon",
+    map: "https://www.google.com/maps",
     page: "/artisan",
     image: boucher,
     propos: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus eleifend ante sem, id volutpat massa fermentum nec. Praesent volutpat scelerisque mauris, quis sollicitudin tellus sollicitudin. "
@@ -58,6 +59,7 @@ export const threeCrafstmen = [
     note: 4.8,
     specialite: "boulanger",
     ville: "Montélimar",
+    map: "https://www.google.com/maps",
     page: "/artisan",
     image: boulanger,
     propos: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus eleifend ante sem, id volutpat massa fermentum nec. Praesent volutpat scelerisque mauris, quis sollicitudin tellus sollicitudin. "
@@ -68,10 +70,103 @@ export const threeCrafstmen = [
     note: 4.9,
     specialite: "chocolatier",
     ville: "Lyon",
+    map: "https://www.google.com/maps",
     page: "/artisan",
     image: chocolat,
     propos: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus eleifend ante sem, id volutpat massa fermentum nec. Praesent volutpat scelerisque mauris, quis sollicitudin tellus sollicitudin. "
 
   },
+
+];
+
+export const craftsmenList = [
+  {
+    nom: "Boucherie Dumont",
+    note: 4.5,
+    specialite: "boucher",
+    ville: "Lyon",
+    map: "https://www.google.com/maps",
+    page: "/liste",
+
+  },
+  {
+    nom: "Au pain chaud",
+    note: 4.8,
+    specialite: "boulanger",
+    ville: "Montélimar",
+    map: "https://www.google.com/maps",
+    page: "/liste",
+
+
+  },
+  {
+    nom: "Chocolaterie Labbé",
+    note: 4.9,
+    specialite: "chocolatier",
+    ville: "Lyon",
+    map: "https://www.google.com/maps",
+    page: "/liste",
+
+
+  },
+  {
+    nom: "Boucherie Dumont",
+    note: 4.5,
+    specialite: "boucher",
+    ville: "Lyon",
+    map: "https://www.google.com/maps",
+    page: "/liste",
+
+  },
+  {
+    nom: "Au pain chaud",
+    note: 4.8,
+    specialite: "boulanger",
+    ville: "Montélimar",
+    map: "https://www.google.com/maps",
+    page: "/liste",
+
+
+  },
+  {
+    nom: "Chocolaterie Labbé",
+    note: 4.9,
+    specialite: "chocolatier",
+    ville: "Lyon",
+    map: "https://www.google.com/maps",
+    page: "/liste",
+
+
+  },
+  {
+    nom: "Boucherie Dumont",
+    note: 4.5,
+    specialite: "boucher",
+    ville: "Lyon",
+    map: "https://www.google.com/maps",
+    page: "/liste",
+
+  },
+  {
+    nom: "Au pain chaud",
+    note: 4.8,
+    specialite: "boulanger",
+    ville: "Montélimar",
+    map: "https://www.google.com/maps",
+    page: "/liste",
+
+
+  },
+  {
+    nom: "Chocolaterie Labbé",
+    note: 4.9,
+    specialite: "chocolatier",
+    ville: "Lyon",
+    map: "https://www.google.com/maps",
+    page: "/liste",
+
+
+  },
+
 
 ];

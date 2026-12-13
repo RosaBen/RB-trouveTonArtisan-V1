@@ -94,11 +94,41 @@ address {
   width: 300px;
 }
 
-.open-form {
-  border: none;
+/* Liste page */
+
+.list-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #f1f8fc;
+  margin-bottom: 2rem;
+  position: relative;
+}
+
+.list-card {
+  width: 310px;
+  height: 150px;
   background: #0074c7;
   color: #f1f8fc;
-  padding: 0.5rem;
-  border-radius: 0.5rem;
-  letter-spacing: 1px;
+  border-radius: 1rem;
+  padding: 1rem 1.5rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  text-transform: capitalize;
+}
+
+.list-card .note {
+  width: 55px;
+  height: 55px;
+  font-size: 1.5rem;
+}
+
+.list-card h2 {
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+.list-card p {
+  margin-bottom: 1rem;
 }

@@ -11,7 +11,7 @@ import RGPD from "./pages/RGPD";
 import "./assets/styles/header_footer.css";
 import "./assets/styles/cards.css";
 import "./assets/styles/form.css";
-import { threeCrafstmen } from "./assets/data/data";
+import { threeCrafstmen, craftsmenList } from "./assets/data/data.js";
 
 function App() {
   return (
@@ -25,7 +25,10 @@ function App() {
           path="/artisan"
           element={<Artisan homecards={threeCrafstmen} />}
         />
-        <Route path="/liste" element={<ListArtisans />} />
+        <Route
+          path="/liste"
+          element={<ListArtisans listcards={craftsmenList} />}
+        />
         <Route path="/accessibilite" element={<Accessibility />} />
         <Route path="/cookies" element={<Cookies />} />
         <Route path="/mentions" element={<Mentions />} />
