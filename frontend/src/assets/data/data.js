@@ -5,19 +5,19 @@ import chocolat from "../images/chocolat.jpg";
 export const pagesHeader = [
   {
     path: "/liste",
-    title: "Alimentation"
+    title: "alimentation"
   },
   {
     path: "/liste",
-    title: "Bâtiments"
+    title: "bâtiments"
   },
   {
     path: "/liste",
-    title: "Fabrication"
+    title: "fabrication"
   },
   {
     path: "/liste",
-    title: "Services"
+    title: "services"
   }
 
 ];

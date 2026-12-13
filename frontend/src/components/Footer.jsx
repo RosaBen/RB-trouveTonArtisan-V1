@@ -26,6 +26,7 @@ export default function Footer() {
           close={() => setOpenLinks(false)}
           modalLinks={pagesFooter}
           classn="footer-links"
+          path="/accessibilite"
         />
       )}
       <Link to="/">

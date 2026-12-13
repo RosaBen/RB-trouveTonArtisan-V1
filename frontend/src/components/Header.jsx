@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import { TiThMenu } from "react-icons/ti";
 import { pagesHeader } from "../assets/data/data.js";
 import PopUpModal from "./PopUpModal.jsx";
@@ -9,9 +9,9 @@ import logo from "../assets/images/Logo.png";
 import SearchBar from "./SearchBar";
 import { useState } from "react";
 
-export default function Header() {
+export default function Header({ inputText, setInputText }) {
   const [open, setOpen] = useState(false);
-  const [inputText, setInputText] = useState("");
+  const location = useLocation();
   function toggle() {
     setOpen(true);
   }
@@ -24,6 +24,7 @@ export default function Header() {
           close={() => setOpen(false)}
           modalLinks={pagesHeader}
           classn="header-links"
+          path="/liste"
         />
       )}
       <Link to="/">
@@ -33,7 +34,9 @@ export default function Header() {
           className="img-fluid logo-btn"
         />
       </Link>
-      <SearchBar inputText={inputText} setInputText={setInputText} />
+      {location.pathname === "/" && (
+        <SearchBar inputText={inputText} setInputText={setInputText} />
+      )}
     </>
   );
 }
