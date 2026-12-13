@@ -27,10 +27,10 @@ export default function Cards({ homecards }) {
     <>
       {location.pathname === "/" && homeCards}
       {location.pathname === "/artisan" && (
-        <>
+        <main className="artisan-page">
           <div className="craftman-infos">
             <h1>{craftman.nom}</h1>;
-            <img src={craftman.image} alt="" />
+            <img src={craftman.image} alt={craftman.nom} />
             <div className="note">{craftman.note}</div>
             <p>{craftman.specialite}</p>
             <address>
@@ -45,7 +45,7 @@ export default function Cards({ homecards }) {
             text="Contactez"
             classn="open-form"
           />
-        </>
+        </main>
       )}
     </>
   );
