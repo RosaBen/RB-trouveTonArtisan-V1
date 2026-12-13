@@ -1,0 +1,134 @@
+.note {
+  background: #f1f8fc;
+  color: #00497c;
+  font-weight: 700;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon {
+  font-size: 1.5rem;
+}
+
+address {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+/* Home page */
+
+.home-card {
+  width: 300px;
+  height: 150px;
+  background: #0074c7;
+  border-radius: 1rem;
+  padding: 1rem 1.5rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  text-transform: capitalize;
+}
+
+.craftman {
+  color: #f1f8fc;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.home-card .note {
+  width: 50px;
+  height: 50px;
+  font-size: 1.5rem;
+}
+
+/* Artisan page */
+
+.artisan-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #f1f8fc;
+  margin-bottom: 2rem;
+  position: relative;
+}
+
+.craftman-infos {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.craftman-infos img {
+  width: 250px;
+  margin-bottom: 2rem;
+}
+
+.craftman-infos .note,
+.craftman-infos p,
+.craftman-infos address {
+  margin-bottom: 2rem;
+}
+
+.craftman-infos p:nth-child(4) {
+  text-transform: capitalize;
+  font-size: 2rem;
+}
+
+.craftman-infos .note {
+  width: 65px;
+  height: 65px;
+  font-size: 2rem;
+}
+
+.craftman-infos h2 {
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+.craftman-infos p:nth-child(7) {
+  line-height: 1.7;
+  width: 300px;
+}
+
+/* Liste page */
+
+.list-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #f1f8fc;
+  margin-bottom: 2rem;
+  position: relative;
+}
+
+.list-card {
+  width: 310px;
+  height: 150px;
+  background: #0074c7;
+  color: #f1f8fc;
+  border-radius: 1rem;
+  padding: 1rem 1.5rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  text-transform: capitalize;
+}
+
+.list-card .note {
+  width: 55px;
+  height: 55px;
+  font-size: 1.5rem;
+}
+
+.list-card h2 {
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+.list-card p {
+  margin-bottom: 1rem;
+}
