@@ -43,21 +43,24 @@ export const threeCrafstmen = [
     nom: "Boucherie Dumont",
     note: 4.5,
     specialite: "boucher",
-    ville: "Lyon"
+    ville: "Lyon",
+    page: "/artisan"
 
   },
   {
     nom: "Au pain chaud",
     note: 4.8,
     specialite: "boulanger",
-    ville: "Montélimar"
+    ville: "Montélimar",
+    page: "/artisan"
 
   },
   {
     nom: "Chocolaterie Labbé",
     note: 4.9,
     specialite: "chocolatier",
-    ville: "Lyon"
+    ville: "Lyon",
+    page: "/artisan"
 
   },
 

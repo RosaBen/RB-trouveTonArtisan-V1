@@ -9,6 +9,7 @@ import Cookies from "./pages/Cookies";
 import Mentions from "./pages/Mentions";
 import RGPD from "./pages/RGPD";
 import "./assets/styles/header_footer.css";
+import "./assets/styles/cards.css";
 
 function App() {
   return (
