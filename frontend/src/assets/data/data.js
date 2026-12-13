@@ -37,3 +37,28 @@ export const pagesFooter = [
   }
 
 ];
+
+export const threeCrafstmen = [
+  {
+    nom: "Boucherie Dumont",
+    note: 4.5,
+    specialite: "boucher",
+    ville: "Lyon"
+
+  },
+  {
+    nom: "Au pain chaud",
+    note: 4.8,
+    specialite: "boulanger",
+    ville: "Montélimar"
+
+  },
+  {
+    nom: "Chocolaterie Labbé",
+    note: 4.9,
+    specialite: "chocolatier",
+    ville: "Lyon"
+
+  },
+
+];

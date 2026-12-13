@@ -11,6 +11,7 @@ import { useState } from "react";
 
 export default function Header() {
   const [open, setOpen] = useState(false);
+  const [inputText, setInputText] = useState("");
   function toggle() {
     setOpen(true);
   }
@@ -32,7 +33,7 @@ export default function Header() {
           className="img-fluid logo-btn"
         />
       </Link>
-      <SearchBar />
+      <SearchBar inputText={inputText} setInputText={setInputText} />
     </>
   );
 }
