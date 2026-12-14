@@ -1,0 +1,14 @@
+{
+  "name": "server",
+  "version": "1.0.0",
+  "description": "Serveur to find a craftsman in a French region",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "Rosa B",
+  "license": "ISC",
+  "packageManager": "pnpm@10.26.0"
+}
