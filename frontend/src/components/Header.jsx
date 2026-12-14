@@ -34,7 +34,7 @@ export default function Header({ inputText, setInputText }) {
           className="img-fluid logo-btn"
         />
       </Link>
-      {location.pathname === "/" && (
+      {(location.pathname === "/" || location.pathname === "/404") && (
         <SearchBar inputText={inputText} setInputText={setInputText} />
       )}
     </>
