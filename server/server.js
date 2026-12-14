@@ -1,24 +1,22 @@
 import http from "node:http";
-import { threeCrafstmen } from "./DB/data";
+import { getData } from "./DB/data.js";
 
 const PORT = 8000;
 
-// const animal = {
-//   type: "cattle",
-//   name: "Yak Nicholson"
-// };
-// console.log(JSON.stringify(animal));
 
-const server = http.createServer((req, res) => {
-  // res.write("this is some data \n");
-  // res.write("this is some more data \n");
-  // if (req.url === "/api" && req.method === "GET") {
-  //   res.end("good");
-  // } else {
-  //   res.end("incorrect");
-  // }
-  console.log(req.url);
-  res.end("hello", 'utf8', () => console.log("response end"));
+const server = http.createServer(async (req, res) => {
+
+  const crafstmen = await getData();
+
+  if (req.url === "/api" && req.method === "GET") {
+    res.setHeader("Content-Type", "application/json");
+    res.statusCode = 200;
+    res.end(JSON.stringify(crafstmen));
+  } else {
+    res.statusCode = 404;
+    res.end(JSON.stringify({ error: "not found", message: "The requested route does not exist" }));
+
+  }
 });
 
 

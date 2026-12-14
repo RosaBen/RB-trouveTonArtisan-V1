@@ -1,6 +1,4 @@
-import boulanger from "../images/boulangerie.svg";
-import boucher from "../images/boucher.jpg";
-import chocolat from "../images/chocolat.jpg";
+
 
 export const pagesHeader = [
   {
@@ -50,7 +48,6 @@ export const threeCrafstmen = [
     ville: "Lyon",
     map: "https://www.google.com/maps",
     page: "/artisan",
-    image: boucher,
     propos: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus eleifend ante sem, id volutpat massa fermentum nec. Praesent volutpat scelerisque mauris, quis sollicitudin tellus sollicitudin. "
 
   },
@@ -61,7 +58,6 @@ export const threeCrafstmen = [
     ville: "Montélimar",
     map: "https://www.google.com/maps",
     page: "/artisan",
-    image: boulanger,
     propos: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus eleifend ante sem, id volutpat massa fermentum nec. Praesent volutpat scelerisque mauris, quis sollicitudin tellus sollicitudin. "
 
   },
@@ -72,7 +68,6 @@ export const threeCrafstmen = [
     ville: "Lyon",
     map: "https://www.google.com/maps",
     page: "/artisan",
-    image: chocolat,
     propos: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus eleifend ante sem, id volutpat massa fermentum nec. Praesent volutpat scelerisque mauris, quis sollicitudin tellus sollicitudin. "
 
   },
@@ -170,3 +165,7 @@ export const craftsmenList = [
 
 
 ];
+
+export async function getData () {
+  return threeCrafstmen;
+}
