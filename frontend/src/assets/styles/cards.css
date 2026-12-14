@@ -18,6 +18,10 @@ address {
   gap: 1rem;
 }
 
+a {
+  color: #f1f8fc;
+}
+
 /* Home page */
 
 .home-card {
@@ -48,9 +52,6 @@ address {
 /* Artisan page */
 
 .artisan-page {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
   color: #f1f8fc;
   margin-bottom: 2rem;
   position: relative;
@@ -97,12 +98,15 @@ address {
 /* Liste page */
 
 .list-page {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
   color: #f1f8fc;
   margin-bottom: 2rem;
   position: relative;
+}
+
+.card-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
 }
 
 .list-card {

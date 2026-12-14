@@ -25,7 +25,9 @@ export default function ListArtisans({
           {specialites}
         </select>
       </div>
-      <Cards listcards={listcards} />
+      <div className="card-list">
+        <Cards listcards={listcards} />
+      </div>
     </main>
   );
 }
