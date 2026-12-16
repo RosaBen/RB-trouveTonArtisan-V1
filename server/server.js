@@ -1,6 +1,6 @@
 import http from "node:http";
 import { getData } from "./DB/data.js";
-import { sendResponse } from "./Utils/sendresponse.js";
+import { sendResponse, getDataByPathParams } from "./Utils/utils.js";
 
 const PORT = 8000;
 
@@ -13,10 +13,14 @@ const server = http.createServer(async (req, res) => {
     sendResponse(res, 200, crafstmen);
   } else if (req.url.startsWith("/api/ville") && req.method === "GET") {
     const ville = req.url.split('/').pop();
-    const filterData = crafstmen.filter(city => {
-      return city.ville.toLowerCase() === ville.toLowerCase();
-    });
-    sendResponse(res, 200, filterData);
+    const filteredData = getDataByPathParams(destinations, 'ville', ville);
+    sendJSONResponse(res, 200, filteredData);
+    sendResponse(res, 200, filteredData);
+  } else if (req.url.startsWith("/api/country") && req.method === "GET") {
+    const pays = req.url.split('/').pop();
+    const filteredData = getDataByPathParams(destinations, 'pays', pays);
+    sendJSONResponse(res, 200, filteredData);
+    sendResponse(res, 200, filteredData);
   }
   else {
     sendResponse(res, 404, { error: "not found", message: "The requested route does not exist" });
