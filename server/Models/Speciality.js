@@ -11,6 +11,11 @@ const Speciality = sequelize.define("Speciality", {
   nom: {
     type: DataTypes.STRING,
     allowNull: false,
+    unique: true
+  },
+  id_categorie: {
+    type: DataTypes.INTEGER,
+    allowNull: false
   }
 }, {
   tableName: "specialite",

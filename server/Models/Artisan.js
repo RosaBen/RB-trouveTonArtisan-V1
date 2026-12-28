@@ -37,6 +37,10 @@ const Artisan = sequelize.define("Artisan", {
     type: DataTypes.BOOLEAN,
     allowNull: false,
     defaultValue: false
+  },
+  id_specialite: {
+    type: DataTypes.INTEGER,
+    allowNull: false
   }
 }, {
   tableName: "artisan",
