@@ -28,4 +28,10 @@ sudo mysql < DB/data.sql
 3. [maquette desktop](https://www.figma.com/design/cYEekiyBFhjf1j5cQlDz4X/Untitled?node-id=57-462&p=f&t=Cv3znr7twBeDtulS-0)
 
 
+## Ressources 
+
+1. [Create server using express-sequelize](https://medium.com/@prashantbansal500/nodejs-server-using-express-sequelize-and-mysql-de51b91bb796)
+2. [Sequelize-docs](https://sequelize.org/docs/v6/)
+
+
 
