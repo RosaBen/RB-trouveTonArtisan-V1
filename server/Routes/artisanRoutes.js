@@ -16,5 +16,6 @@ router.get("/artisans", async (req, res) => {
   }
 });
 
+
 export default router;
 

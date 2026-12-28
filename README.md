@@ -33,6 +33,7 @@ sudo mysql < DB/data.sql
 1. [Create server using express-sequelize](https://medium.com/@prashantbansal500/nodejs-server-using-express-sequelize-and-mysql-de51b91bb796)
 2. [Sequelize-docs](https://sequelize.org/docs/v6/)
 3. [defining association with sequelize"](https://medium.com/@lasinthaattanayake/defining-associations-in-sequelize-modeling-cardinalities-for-node-js-applications-677925605551")
+4. [devHandbook](https://devhandbook.com/nodejs/express/router/)
 
 
 

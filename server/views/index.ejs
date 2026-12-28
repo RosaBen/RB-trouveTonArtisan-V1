@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+      <%= title %>
+    </title>
+  </head>
+
+  <body>
+    <h1>
+      <%= title %>
+    </h1>
+    <% artisans.forEach(artisan=> { %>
+      <div>
+        <h2>
+          <%= artisan.nom %>
+        </h2>
+        <div>
+          <div>
+            <h3>
+              <%= artisan.Speciality.nom %>
+            </h3>
+            <p>
+              <%= artisan.ville %>
+            </p>
+          </div>
+          <div>
+            <%= artisan.note %>
+          </div>
+        </div>
+
+
+      </div>
+      <hr>
+
+
+      <% }) %>
+  </body>
+
+</html>
