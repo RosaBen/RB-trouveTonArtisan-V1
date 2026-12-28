@@ -1,34 +1,30 @@
-import http from "node:http";
-import { getData } from "./DB/data.js";
-import { sendResponse, getDataByPathParams } from "./Utils/utils.js";
-
-const PORT = 8000;
+import express from "express";
+import { sequelize } from "./DB/database.js";
+import artisanRoutes from "./Routes/artisanRoutes.js";
 
 
-const server = http.createServer(async (req, res) => {
+const app = express();
 
-  const crafstmen = await getData();
+const PORT = 3000;
 
-  if (req.url === "/api" && req.method === "GET") {
-    sendResponse(res, 200, crafstmen);
-  } else if (req.url.startsWith("/api/ville") && req.method === "GET") {
-    const ville = req.url.split('/').pop();
-    const filteredData = getDataByPathParams(destinations, 'ville', ville);
-    sendJSONResponse(res, 200, filteredData);
-    sendResponse(res, 200, filteredData);
-  } else if (req.url.startsWith("/api/country") && req.method === "GET") {
-    const pays = req.url.split('/').pop();
-    const filteredData = getDataByPathParams(destinations, 'pays', pays);
-    sendJSONResponse(res, 200, filteredData);
-    sendResponse(res, 200, filteredData);
-  }
-  else {
-    sendResponse(res, 404, { error: "not found", message: "The requested route does not exist" });
+app.use(express.json());
+app.use(artisanRoutes);
 
+
+app.get('/', (req, res) => { res.send("hello"); });
+
+
+
+
+
+app.listen(PORT, async () => {
+  console.log(`server running: ${PORT}`);
+  try {
+    await sequelize.authenticate();
+    console.log('Connection has been established successfully.');
+    await sequelize.sync();
+    console.log('Databse synced');
+  } catch (error) {
+    console.error('Unable to connect to the database:', error);
   }
 });
-
-
-
-
-server.listen(PORT, () => console.log(`server running: ${PORT}`));
